@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>EcoConectar</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoConectar - Combate ao Desperdício</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">EcoConectar</div>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#app">O Aplicativo</a>
+            <a href="#ia">Assistente IA</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">Alternar Modo</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Conectando quem tem de sobra com quem precisa</h1>
+            <p>Sua plataforma direta para reduzir o desperdício de alimentos através da tecnologia.</p>
+            <a href="#app" class="btn-primary">Conhecer Aplicativo</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <h2>O Problema e a Nossa Solução</h2>
+        <div class="grid-2">
+            <div>
+                <p>Toneladas de alimentos são descartadas diariamente enquanto milhões passam fome. O nosso aplicativo funciona como uma **conexão direta** entre supermercados, restaurantes, produtores e ONGs ou consumidores finais.</p>
+                <p>Com um clique, alimentos perfeitamente seguros que seriam descartados encontram um novo destino de forma rápida e segura.</p>
+            </div>
+            <div class="gallery">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80" alt="Feira de alimentos frescos">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=500&q=80" alt="Doação de alimentos">
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="bg-alt">
+        <div class="container text-center">
+            <h2>Simulador do Aplicativo em Ação</h2>
+            <p>Escolha seu perfil abaixo para ver como você interage na nossa rede:</p>
+            
+            <div class="profile-tabs">
+                <button class="tab-btn active" onclick="switchProfile('doador')">Sou Doador (Comércio)</button>
+                <button class="tab-btn" onclick="switchProfile('receptor')">Sou Receptor (ONG/Cidadão)</button>
+            </div>
+
+            <div id="panel-doador" class="app-panel">
+                <h3>Anunciar Alimentos</h3>
+                <form id="form-doacao" onsubmit="adicionarAlimento(event)">
+                    <input type="text" id="nome-alimento" placeholder="Ex: 10kg de Tomates Orgânicos" required>
+                    <button type="submit" class="btn-secundary">Anunciar para Retirada</button>
+                </form>
+            </div>
+
+            <div id="panel-receptor" class="app-panel hidden">
+                <h3>Alimentos Disponíveis na Sua Região</h3>
+                <p>Fique atento às notificações de novos lotes.</p>
+            </div>
+
+            <div class="feed-container">
+                <h4>Mural de Conexões em Tempo Real:</h4>
+                <ul id="feed-alimentos">
+                    <li><strong>Supermercado Preço Bom</strong> doou 15 pacotes de pães (Retirada até às 18h)</li>
+                    <li><strong>Hortifruti Verde</strong> doou 5 caixas de laranjas (Retirada imediata)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="ia" class="container">
+        <h2>Assistente Virtual EcoIA</h2>
+        <p>Tem dúvidas sobre como armazenar alimentos, prazos de validade ou receitas de aproveitamento integral? Pergunte para a nossa inteligência artificial especialista!</p>
+        
+        <div class="chat-box">
+            <div class="chat-log" id="chat-log">
+                <p class="bot-msg"><strong>EcoIA:</strong> Olá! Pergunte-me algo como: "Como conservar bananas por mais tempo?" ou "Ideia de receita com casca de louco/legumes".</p>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Digite sua dúvida sobre desperdício...">
+                <button onclick="perguntarIA()" class="btn-primary">Perguntar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="bg-alt">
+        <div class="container max-w-small">
+            <h2 class="text-center">Fale Conosco</h2>
+            <form action="#" method="POST" class="form-contato">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" rows="4" required></textarea>
+
+                <button type="submit" class="btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoConectar. Todos os direitos reservados. Juntos contra o desperdício.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

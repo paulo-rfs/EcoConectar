@@ -1,0 +1,296 @@
+/* Definição de Variáveis de Cores (Tema Escuro Padrão) */
+[data-theme="dark"] {
+    --bg-principal: #0b0f19; /* Preto azulado */
+    --bg-secundario: #161f32; /* Azul bem escuro */
+    --texto: #f3f4f6;
+    --texto-suave: #9ca3af;
+    --cor-azul: #2563eb;
+    --cor-verde: #10b981; /* Verde sustentável */
+    --borda: #1e293b;
+}
+
+/* Variáveis para o Tema Claro */
+[data-theme="light"] {
+    --bg-principal: #ffffff;
+    --bg-secundario: #f0f4f8; /* Azul bem claro */
+    --texto: #1f2937;
+    --texto-suave: #4b5563;
+    --cor-azul: #1d4ed8;
+    --cor-verde: #059669;
+    --borda: #e5e7eb;
+}
+
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-principal);
+    color: var(--texto);
+    transition: background-color 0.3s, color 0.3s;
+    line-height: 1.6;
+}
+
+.container {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.max-w-small { max-width: 600px; }
+.text-center { text-align: center; }
+.bg-alt { background-color: var(--bg-secundario); }
+.hidden { display: none !important; }
+
+/* Cabeçalho e Navegação */
+header {
+    background-color: var(--bg-secundario);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--borda);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-verde);
+}
+
+nav a {
+    color: var(--texto);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover { color: var(--cor-azul); }
+
+.btn-theme {
+    background: transparent;
+    border: 2px solid var(--cor-azul);
+    color: var(--texto);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Banner Principal */
+.hero {
+    background: linear-gradient(135deg, rgba(11,15,25,0.9) 30%, rgba(16,185,129,0.2) 100%), 
+                url('https://images.unsplash.com/photo-1610348725531-843dff14446c?auto=format&fit=crop&w=1200&q=80') center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #ffffff; /* Fica sempre visível */
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: #e5e7eb;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: var(--cor-verde);
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.btn-secundary {
+    background-color: var(--cor-azul);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Layout em Grid e Fotos */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--borda);
+}
+
+/* Interatividade: Abas e Feed do App */
+.profile-tabs {
+    margin: 25px 0;
+}
+
+.tab-btn {
+    background-color: var(--bg-principal);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.tab-btn.active {
+    background-color: var(--cor-verde);
+    color: white;
+    border-color: var(--cor-verde);
+}
+
+.app-panel {
+    background: var(--bg-principal);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--borda);
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+#form-doacao input {
+    padding: 10px;
+    width: 70%;
+    margin-right: 10px;
+    border: 1px solid var(--borda);
+    border-radius: 4px;
+    background: var(--bg-secundario);
+    color: var(--texto);
+}
+
+.feed-container {
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+    text-align: left;
+}
+
+#feed-alimentos {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#feed-alimentos li {
+    background: var(--bg-principal);
+    padding: 12px;
+    margin-bottom: 8px;
+    border-left: 4px solid var(--cor-azul);
+    border-radius: 4px;
+}
+
+/* Chat da Inteligência Artificial */
+.chat-box {
+    background-color: var(--bg-secundario);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.chat-log {
+    height: 250px;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.chat-log p {
+    padding: 10px 15px;
+    border-radius: 6px;
+    max-width: 80%;
+}
+
+.bot-msg {
+    background-color: var(--bg-principal);
+    align-self: flex-start;
+    border-left: 3px solid var(--cor-verde);
+}
+
+.user-msg {
+    background-color: var(--cor-azul);
+    color: white;
+    align-self: flex-end;
+}
+
+.chat-input-area {
+    display: flex;
+    border-top: 1px solid var(--borda);
+}
+
+.chat-input-area input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background-color: var(--bg-principal);
+    color: var(--texto);
+}
+
+/* Formulários de Contato */
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+.form-contato input, .form-contato textarea {
+    padding: 12px;
+    background-color: var(--bg-principal);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 4px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: var(--bg-secundario);
+    border-top: 1px solid var(--borda);
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+}
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .grid-2, .gallery { grid-template-columns: 1fr; }
+    header { flex-direction: column; gap: 15px; }
+    #form-doacao input { width: 100%; margin-bottom: 10px; }
+}
